@@ -1,0 +1,14 @@
+{
+  "name": "centr-krasok-bot",
+  "version": "1.0.0",
+  "description": "AI Telegram бот для Центр Красок #1 (Groq)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.9.0",
+    "dotenv": "^16.0.0",
+    "telegraf": "^4.16.3"
+  }
+}
